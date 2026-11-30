@@ -1,0 +1,17 @@
+Lab Experiment 9 – Reflection Questions
+Student: Kal-el Rohttis
+
+1. What is the purpose of routing in React applications?
+Routing lets users move between different pages in an application without reloading the whole browser page.
+
+2. Why should cart state be stored in the top-level component?
+The cart state is stored in the App component so the Home, Products, and Cart pages can all access the same cart information through props.
+
+3. How did you prevent duplicate cart items?
+I used the some() method to check whether a product ID is already in the cart before adding it.
+
+4. What role did AI tools play in your development process?
+AI helped me create starter components, set up the routes, write CSS, and understand how the cart state and props work. I reviewed and tested the code as I worked.
+
+5. What improvements would you add to this application?
+I would add product categories, a search bar, quantity controls, and a checkout page.
